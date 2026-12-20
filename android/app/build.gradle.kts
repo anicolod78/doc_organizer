@@ -17,7 +17,7 @@ if (hasReleaseSigning) {
 }
 
 android {
-    namespace = "it.tndigit.doc_organizer"
+    namespace = "it.anicolod.doc_organizer"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -31,7 +31,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "it.tndigit.doc_organizer"
+        applicationId = "it.anicolod.doc_organizer"
         // 24 e' il minimo richiesto da cunning_document_scanner (ML Kit Document Scanner).
         minSdk = 24
         targetSdk = flutter.targetSdkVersion

@@ -1,4 +1,4 @@
-package it.tndigit.doc_organizer
+package it.anicolod.doc_organizer
 
 import io.flutter.embedding.android.FlutterActivity
 
